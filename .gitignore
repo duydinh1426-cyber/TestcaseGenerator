@@ -1,0 +1,23 @@
+# ============================================================
+# .gitignore — Testcase Generator
+# ============================================================
+
+# ⚠️ QUAN TRỌNG: File chứa API key — KHÔNG commit!
+config.properties
+
+# Build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
